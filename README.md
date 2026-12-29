@@ -142,8 +142,11 @@ setting at a time.
 ## One space over
 
 The idea for `--input` came from [Yusuke Endoh’s ASCII fluid simulator](https://www.ioccc.org/2012/endoh1/index.html).
-You draw the starting shape of the water with text, then let the physics
-take over. What would happen if you could do that with a piece of music?
+Endoh lets you draw a world. A row of `#` characters holds the water back.
+Leave a gap and the water drains through.
+
+What the Fugue?! borrows that idea and uses the balance of ink and empty
+space on the page to set five musical clocks running.
 
 `wtf` folds the page onto a grid 12 rows high and 16 columns wide. The rows
 give some pitches a head start. The columns set the five clocks slightly
